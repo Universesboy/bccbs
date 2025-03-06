@@ -1,46 +1,92 @@
-# Getting Started with Create React App
+# Badminton Club Court Booking System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive web application for booking badminton courts. This system allows users to view available courts, book time slots, and manage their bookings.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **User Authentication**: Sign up, login, and user profile management
+- **Court Browsing**: View all available courts with details and images
+- **Booking System**: Book courts by selecting date, time, and duration
+- **Real-time Availability**: See which time slots are available for booking
+- **Booking Management**: View, modify, and cancel your bookings
+- **Admin Panel**: For staff to manage courts and bookings (coming soon)
 
-### `npm start`
+## Technology Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Frontend**: React.js with TypeScript
+- **Styling**: Tailwind CSS for responsive design
+- **Routing**: React Router for navigation
+- **State Management**: React Context API
+- **Date Handling**: date-fns for date manipulation
+- **HTTP Requests**: Axios for API communication (for future backend integration)
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js (v14 or later)
+- npm or yarn
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repository:
+   ```
+   git clone https://github.com/yourusername/badminton-court-booking.git
+   cd badminton-court-booking
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install dependencies:
+   ```
+   npm install
+   # or
+   yarn install
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Start the development server:
+   ```
+   npm start
+   # or
+   yarn start
+   ```
 
-### `npm run eject`
+4. Open your browser and navigate to `http://localhost:3000`
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Project Structure
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── components/       # Reusable UI components
+│   ├── auth/         # Authentication related components
+│   ├── booking/      # Booking related components
+│   ├── common/       # Common UI components (Button, Card, etc.)
+│   ├── courts/       # Court listing and details components
+│   └── layout/       # Layout components (Navbar, Footer, etc.)
+├── context/          # React Context for state management
+├── hooks/            # Custom React hooks
+├── pages/            # Page components
+├── services/         # Service functions for API calls
+├── types/            # TypeScript type definitions
+└── utils/            # Utility functions
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Current Status
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+This project is currently in development. The frontend UI is functional with mock data. Backend integration will be added in future updates.
 
-## Learn More
+## Future Enhancements
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Backend API integration
+- User registration
+- Payment processing
+- Email notifications
+- Admin dashboard
+- Mobile app version
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Acknowledgments
+
+- Icons from Heroicons
+- Images from Unsplash
